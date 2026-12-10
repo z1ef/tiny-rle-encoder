@@ -1,0 +1,1 @@
+f=require('fs'),d='/input/',o=process.env.MAKEFUN_OUTPUT_DIR||'/output',i=f.readdirSync(d)[0],s=f.readFileSync(d+i)+'',s=s.slice(s.indexOf('\n')+1).replace(/(.)\1*/g,m=>m.length+m[0]),f.mkdirSync(o,{recursive:!0}),f.writeFileSync(o+'/'+i.slice(0,-2)+'out',s)
